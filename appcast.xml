@@ -3,13 +3,13 @@
     <channel>
         <title>Sniplus</title>
         <item>
-            <title>0.1.135</title>
-            <pubDate>Wed, 09 Dec 2026 16:03:11 -0300</pubDate>
-            <sparkle:version>135.1</sparkle:version>
-            <sparkle:shortVersionString>0.1.135</sparkle:shortVersionString>
+            <title>0.1.136</title>
+            <pubDate>Wed, 09 Dec 2026 16:18:54 -0300</pubDate>
+            <sparkle:version>136.1</sparkle:version>
+            <sparkle:shortVersionString>0.1.136</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/tonicaval/sniplus-install/releases/download/v0.1.135-1/Sniplus-135.1.dmg" length="14430966" type="application/octet-stream" sparkle:edSignature="nFyKzOaXaxiv6Wi5AOtPjwxLmYul+FMqpVKEXixaGb3ALDhheVnqSuZ+dwhJLBDA2Uf6H1EShiaec4I6qSdVDA=="/>
+            <enclosure url="https://github.com/tonicaval/sniplus-install/releases/download/v0.1.136-1/Sniplus-136.1.dmg" length="14433042" type="application/octet-stream" sparkle:edSignature="6yHX+ymTIg4hNoSzOn4LffoePDs0Q8d/jeOzUOy3pOr1vxcV4VZSlP8AO6oB2HyLU/u4ELQlIuBVIjXuwdNVDw=="/>
         </item>
     </channel>
 </rss>
